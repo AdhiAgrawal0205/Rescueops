@@ -1,4 +1,4 @@
-# RescueOps — Participant Pack
+ # RescueOps(A competition for MERAZ(College Fest)) — Participant Pack 
 
 > **Submission page:** http://10.50.20.214:5000
 > (Open it in your browser. Your laptop must be on the **same network/WiFi** as the organizer. Submit **Round 1 first**, then Round 2, and so on.)
